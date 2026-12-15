@@ -1,6 +1,6 @@
 # CS6480 · AI Oracles for Multiagent Economic Systems
 
-[课程手册](https://yqia03.github.io/AI-Oracles-for-Multiagent-Eco-Systems-cs6480-learning-notes/) · **[期末复习站](https://yqia03.github.io/AI-Oracles-for-Multiagent-Eco-Systems-cs6480-learning-notes/final-review/)** · [下载离线复习教材](https://github.com/yqia03/AI-Oracles-for-Multiagent-Eco-Systems-cs6480-learning-notes/raw/refs/heads/main/final-review/index.html)
+[课程手册](https://yqia03.github.io/AI-Oracles-for-Multiagent-Eco-Systems-cs6480-learning-notes/) · **[期末复习站](https://yqia03.github.io/AI-Oracles-for-Multiagent-Eco-Systems-cs6480-learning-notes/final-review/)** · **[下载 Cheatsheet v2（PDF，4 页）](https://raw.githubusercontent.com/yqia03/AI-Oracles-for-Multiagent-Eco-Systems-cs6480-learning-notes/refs/heads/main/final-review/CS6480_Cheatsheet_v2.pdf)** · [下载离线复习教材](https://github.com/yqia03/AI-Oracles-for-Multiagent-Eco-Systems-cs6480-learning-notes/raw/refs/heads/main/final-review/index.html)
 
 CityUHK CS6480 个人学习手册，用中文讲解课程概念，保留英文术语。期末复习站结合讲义、老师的复习课和 v3 模拟卷，覆盖第 1–9 章，英文为主，中文解析可按需展开。
 
@@ -12,9 +12,9 @@ CityUHK CS6480 个人学习手册，用中文讲解课程概念，保留英文�
 | 跟着例子手算 | [九章导读](https://yqia03.github.io/AI-Oracles-for-Multiagent-Eco-Systems-cs6480-learning-notes/final-review/#chapters) · 9 个互动演示、27 道分层练习 |
 | 看英文答案怎么写 | [v3 样卷讲评](https://yqia03.github.io/AI-Oracles-for-Multiagent-Eco-Systems-cs6480-learning-notes/final-review/#v3) · 逐问解析、得分点与判断改错 |
 | 独立练一套新题 | [计时模拟卷](https://yqia03.github.io/AI-Oracles-for-Multiagent-Eco-Systems-cs6480-learning-notes/final-review/#mock) · 120 分钟，100 分，交卷后自评 |
-| 考前快速回想 | [速查页](https://yqia03.github.io/AI-Oracles-for-Multiagent-Eco-Systems-cs6480-learning-notes/final-review/#quick) · 术语、公式、记忆卡片与双面 A4 PDF |
+| 考前快速回想 | [速查页](https://yqia03.github.io/AI-Oracles-for-Multiagent-Eco-Systems-cs6480-learning-notes/final-review/#quick) · 术语、公式、记忆卡片、Cheatsheet v2 和双面 A4 速查表 |
 
-**离线使用**　下载上方单个 HTML 文件，用浏览器打开即可。进度和草稿默认保存在当前浏览器，可导出答案。计时模拟卷为自拟练习，正式考试安排以课程通知为准。
+**离线使用**　下载上方单个 HTML 文件，用浏览器打开即可。Cheatsheet v2 和双面 A4 速查表均可在速查页离线下载。进度和草稿默认保存在当前浏览器，可导出答案。计时模拟卷为自拟练习，正式考试安排以课程通知为准。
 
 ## 课程笔记与资料
 
@@ -22,7 +22,7 @@ CityUHK CS6480 个人学习手册，用中文讲解课程概念，保留英文�
 
 | 文件夹 | 内容 |
 | --- | --- |
-| [final-review](final-review/) | 单文件互动期末复习站 |
+| [final-review](final-review/) | 单文件互动期末复习站与 Cheatsheet v2 PDF |
 | [Lecture](Lecture/) | 按讲次阅读、搜术语、下载讲义与课件 |
 | [Assignment](Assignment/) | 课程题面与自拟复习题，不含私人提交 |
 | [Project](Project/) | 项目说明、路线图、D2NE 讲义与课件，不含提交物 |
