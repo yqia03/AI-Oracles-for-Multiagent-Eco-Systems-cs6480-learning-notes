@@ -67,3 +67,41 @@
     panel.close();
   },true);
 })();
+
+// CityUHK coursework navigation. Keep the handbook usable without the portfolio.
+;(() => {
+  const header = document.querySelector('.site-header, .sitebar, .book-bar, .u-header');
+  if (!header || document.querySelector('.ai-nav')) return;
+  const course = '6480';
+  const nav = document.createElement('nav');
+  nav.className = 'ai-nav';
+  nav.setAttribute('aria-label', 'CityUHK 课程切换');
+  nav.innerHTML = `
+    <a class="ai-overview" href="https://yqia03.github.io/CityUHK-AI-Coursework/zh.html"><svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round"><path d="m2 11 14-7 14 7-14 7z" fill="currentColor"/><path d="m2 16 14 7 14-7M2 21l14 7 14-7"/></svg><span>课程总览</span></a>
+    <a href="https://yqia03.github.io/Intelligent_Systems-learning-notes-and-files-CityUHK-cs5486/" aria-label="CS5486 智能系统"><span class="ai-number">5486</span><span class="ai-label">智能系统</span></a>
+    <a href="https://yqia03.github.io/Machine_Learning-learning-notes-and-files-CityUHK-cs5489/" aria-label="CS5489 机器学习"><span class="ai-number">5489</span><span class="ai-label">机器学习</span></a>
+    <a href="https://yqia03.github.io/Topics-in-Generative-AI-learning-notes-and-files-CityUHK-cs5494/" aria-label="CS5494 生成式 AI"><span class="ai-number">5494</span><span class="ai-label">生成式 AI</span></a>
+    <a href="https://yqia03.github.io/Explainable_AI-learning-notes-and-files-CityUHK-cs5495/" aria-label="CS5495 可解释 AI"><span class="ai-number">5495</span><span class="ai-label">可解释 AI</span></a>
+    <a href="https://yqia03.github.io/AI-Oracles-for-Multiagent-Eco-Systems-cs6480-learning-notes/" aria-label="CS6480 多智能体" aria-current="true"><span class="ai-number">6480</span><span class="ai-label">多智能体</span></a>
+  `;
+  header.before(nav);
+
+  const hero = document.querySelector('.site-hero, .u-home .u-hero');
+  if (!hero) return;
+  document.body.classList.add('ai-cover');
+  hero.classList.add('ai-hero');
+  const title = hero.querySelector('h1');
+  title.replaceChildren('多智能体经济系统', document.createElement('br'), '中的 AI 预言机');
+  hero.querySelector('.u-kicker, .site-eyebrow').textContent = 'CS' + course + '  /  AI Oracles for Multiagent Economic Systems';
+  const feature = document.createElement('div');
+  feature.className = 'ai-feature';
+  feature.innerHTML = `
+    <a href="https://github.com/yqia03/AI-Oracles-for-Multiagent-Eco-Systems-cs6480-learning-notes/tree/main/Project/practice/dispatch-review-lab">
+      <span>Python 示例 ↗</span>
+      <strong>如何安排维修任务</strong>
+      <small>用 Python 检验两种排程规则是否满足时间约束。三个模拟场景中，两种规则各胜一次，另一次打平。</small>
+    </a>
+    <a href="https://github.com/yqia03/AI-Oracles-for-Multiagent-Eco-Systems-cs6480-learning-notes">课程仓库 ↗</a>
+  `;
+  hero.append(feature);
+})();
