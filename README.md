@@ -39,3 +39,9 @@ CityUHK CS6480 个人学习手册，用中文讲解课程概念，保留英文�
 本仓库由学生整理，供课程学习使用。复习站收录 v3 模拟题与学习讲评，未上传课堂转写原文、教师评分文件、正式考卷或个人提交件。课程材料保留原版权，详见[来源及许可](THIRD_PARTY_NOTICES.md)。
 
 如需离线阅读整套课程笔记，可下载仓库 ZIP，解压后打开根目录的 `index.html`。外部链接需联网。
+
+## 学习平台与维护
+
+[课程总览](https://yqia03.github.io/CityUHK-MScAI-Coursework/zh.html) · [共享模板仓库](https://github.com/yqia03/CityUHK-MScAI-Coursework)
+
+课程笔记使用公共目录。离线复习站仍把试卷、脚本、索引与两份速查表保存在单个 HTML 中。维护导航时请保留草稿、计时器和导出逻辑。公共模板与课程元数据的同步方法见总览仓库的 `platform/README.md`。

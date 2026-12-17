@@ -1,0 +1,307 @@
+{
+  "owner": "yqia03",
+  "hub": "CityUHK-MScAI-Coursework",
+  "courses": {
+    "cs5486": {
+      "slug": "Intelligent_Systems-learning-notes-and-files-CityUHK-cs5486",
+      "short": "智能系统",
+      "shortEn": "Systems"
+    },
+    "cs5489": {
+      "slug": "Machine_Learning-learning-notes-and-files-CityUHK-cs5489",
+      "short": "机器学习",
+      "shortEn": "ML"
+    },
+    "cs5494": {
+      "slug": "Topics-in-Generative-AI-learning-notes-and-files-CityUHK-cs5494",
+      "short": "生成式 AI",
+      "shortEn": "GenAI"
+    },
+    "cs5495": {
+      "slug": "Explainable_AI-learning-notes-and-files-CityUHK-cs5495",
+      "short": "可解释 AI",
+      "shortEn": "XAI"
+    },
+    "cs6480": {
+      "adapter": "static",
+      "story": true,
+      "pages": [
+        "Assignment/index.html",
+        "Project/index.html",
+        "Tutorials/index.html",
+        "References/index.html",
+        "Lecture/index.html"
+      ],
+      "keepTogether": "多智能体经济系统",
+      "zh": "多智能体经济系统中的 AI 预言机",
+      "en": "AI Oracles for Multiagent Economic Systems",
+      "short": "多智能体",
+      "shortEn": "Multiagent AI",
+      "intro": "从分配、博弈和市场的小例子出发，比较不同决策规则。期末复习覆盖第 1–9 章，配有中文解析。",
+      "kind": "独立练习 · Python",
+      "kindEn": "Independent exercise",
+      "feature": "一小时能完成哪些维修？",
+      "featureEn": "Which repairs fit in one hour?",
+      "target": "@/tree/main/Project/practice/dispatch-review-lab",
+      "materials": "Lecture/index.html",
+      "refs": "References/index.html",
+      "unit": "讲",
+      "slug": "AI-Oracles-for-Multiagent-Eco-Systems-cs6480-learning-notes",
+      "zhTopics": "博弈论、资源分配、决策规则",
+      "zhCaption": "用 Python 检验两种排程规则是否满足时间约束。三个模拟场景中，两种规则各胜一次，另一次打平。",
+      "enTopics": "Game theory, resource allocation, decision rules",
+      "enCaption": "A Python reviewer checks two scheduling rules against a time budget. Each rule wins one synthetic case, and the third ends in a tie.",
+      "lessons": [
+        {
+          "no": "01",
+          "url": "Lecture/01/index.html",
+          "title": "AI 预言机与多智能体市场",
+          "en": "AI Oracles and Multiagent Markets",
+          "summary": "怎样把 AI 市场中的参与者、信息和收益写成可检验的模型？",
+          "material": "References/index.html#lecture-01"
+        },
+        {
+          "no": "02",
+          "url": "Lecture/02/index.html",
+          "title": "系统建模与拍卖",
+          "en": "System Modelling and Auctions",
+          "summary": "用估值、出价与支付规则刻画拍卖中的策略。",
+          "material": "References/index.html#lecture-02"
+        },
+        {
+          "no": "03",
+          "url": "Lecture/03/index.html",
+          "title": "最佳响应与均衡",
+          "en": "Best Responses and Equilibria",
+          "summary": "从收益矩阵逐一找出最佳响应，再检查均衡。",
+          "material": "References/index.html#lecture-03"
+        },
+        {
+          "no": "04",
+          "url": "Lecture/04/index.html",
+          "title": "匹配与兼容性",
+          "en": "Matching and Compatibility",
+          "summary": "在双方偏好和兼容条件下理解匹配。",
+          "material": "References/index.html#lecture-04"
+        },
+        {
+          "no": "05",
+          "url": "Lecture/05/index.html",
+          "title": "推荐与福利",
+          "en": "Recommendation and Welfare",
+          "summary": "比较推荐方案对各方福利和资源分配的影响。",
+          "material": "References/index.html#lecture-05"
+        },
+        {
+          "no": "06",
+          "url": "Lecture/06/index.html",
+          "title": "平台激励与反馈",
+          "en": "Platform Incentives and Feedback",
+          "summary": "规则公布后，为什么分数和数据都会变？",
+          "material": "References/index.html#lecture-06"
+        },
+        {
+          "no": "07",
+          "url": "Lecture/07/index.html",
+          "title": "AI 服务市场",
+          "en": "AI Service Markets",
+          "summary": "从档案转写任务看 AI 服务的定价与匹配。",
+          "material": "References/index.html#lecture-07"
+        },
+        {
+          "no": "08",
+          "url": "Lecture/08/index.html",
+          "title": "不确定性下的 AI 服务分配",
+          "en": "AI Allocation under Uncertainty",
+          "summary": "用指派变量检查预算、容量与社会总价值。",
+          "material": "References/index.html#lecture-08"
+        },
+        {
+          "no": "09",
+          "url": "Lecture/09/index.html",
+          "title": "学习与可靠 AI 市场",
+          "en": "Learning and Reliable AI Markets",
+          "summary": "从被选择的反馈出发，理解重复分配与独立审计。",
+          "material": "References/index.html#lecture-09"
+        },
+        {
+          "no": "10",
+          "url": "Lecture/10/index.html",
+          "title": "作为生产者的语言模型智能体",
+          "en": "LLM Agents as Producers",
+          "summary": "如何验收语言模型智能体交付的工作？",
+          "material": "References/index.html#lecture-10"
+        },
+        {
+          "no": "11",
+          "url": "Lecture/11/index.html",
+          "title": "汇总与授权",
+          "en": "Aggregation and Delegation",
+          "summary": "比较汇总意见和委托决策各自需要的信息。",
+          "material": "References/index.html#lecture-11",
+          "extra": true
+        },
+        {
+          "no": "12",
+          "url": "Lecture/12/index.html",
+          "title": "从瓦尔拉斯 CPU 时间定价到 LLM 容量制度",
+          "en": "From Walrasian CPU-Time Pricing to LLM Capacity Institutions",
+          "summary": "从 CPU 时间定价推到大模型的容量分配。",
+          "material": "References/index.html#lecture-12",
+          "extra": true
+        }
+      ],
+      "original": "@/tree/main/Project/practice/dispatch-review-lab",
+      "work": "Assignment/index.html",
+      "review": "final-review/index.html",
+      "groups": {
+        "work": [
+          [
+            "作业与自测",
+            "Assignment/index.html",
+            "习题与学习检查"
+          ],
+          [
+            "课程项目",
+            "Project/index.html",
+            "方法与项目说明"
+          ],
+          [
+            "维修任务调度",
+            "Project/index.html#independent-demo",
+            "独立 Python 示例"
+          ],
+          [
+            "实操与练习",
+            "Tutorials/index.html",
+            "实验与辅导"
+          ]
+        ],
+        "materials": [
+          [
+            "逐讲资料",
+            "Lecture/index.html#catalog",
+            "来源与下载"
+          ],
+          [
+            "授课范围",
+            "Lecture/index.html#canvas-weeks",
+            "Canvas 与考试范围"
+          ],
+          [
+            "实验资料",
+            "Tutorials/index.html#downloads",
+            "配套文件"
+          ]
+        ],
+        "review": [
+          [
+            "期末复习站",
+            "final-review/index.html",
+            "第 1–9 章 · 可离线使用"
+          ],
+          [
+            "诊断测试",
+            "final-review/index.html#diagnostic",
+            "9 题"
+          ],
+          [
+            "逐章复习",
+            "final-review/index.html#chapters",
+            "9 个演示 · 27 道练习"
+          ],
+          [
+            "计时模拟卷",
+            "final-review/index.html#mock",
+            "120 分钟 · 保存草稿"
+          ],
+          [
+            "速查表",
+            "final-review/index.html#quick",
+            "在线检索"
+          ],
+          [
+            "Cheatsheet v2",
+            "final-review/CS6480_Cheatsheet_v2.pdf",
+            "PDF"
+          ]
+        ]
+      },
+      "guides": {
+        "Assignment": [
+          {
+            "label": "Problem sets",
+            "title": "问题集 1–6 及第 7、9 章",
+            "summary": "从八份题面选题练习。提交和评分信息请查阅课程通知。",
+            "target": "#downloads",
+            "status": "仅题面 · TXT 与 PDF"
+          },
+          {
+            "label": "Self-check",
+            "title": "策略偏离与资源分配",
+            "summary": "从教材选一道自测，记录输入、变化和证据，再对照解析。",
+            "target": "#learning-checks",
+            "status": "自拟练习 · 教材解析"
+          }
+        ],
+        "Project": [
+          {
+            "label": "Course project",
+            "title": "项目里程碑与讲义",
+            "summary": "查阅项目说明、路线图与 D2NE 相关课件。",
+            "target": "#downloads",
+            "status": "课程材料 · 无提交件"
+          },
+          {
+            "label": "Protocols",
+            "title": "单智能体与多智能体协议",
+            "summary": "从可比较的任务和记录出发，分析不同决策方法。",
+            "target": "#protocols",
+            "status": "方法说明"
+          },
+          {
+            "label": "Practice",
+            "title": "维修任务调度",
+            "summary": "用相同时间预算比较按总分和单位时间分值排序。",
+            "target": "#independent-demo",
+            "status": "独立练习 · Python"
+          }
+        ]
+      },
+      "indexPages": [
+        "Assignment/index.html",
+        "Project/index.html",
+        "Tutorials/index.html",
+        "Lecture/index.html"
+      ],
+      "library": [
+        [
+          "分讲资料",
+          "Lecture/index.html#catalog"
+        ],
+        [
+          "实验资料",
+          "Tutorials/index.html#downloads"
+        ],
+        [
+          "复习速查",
+          "final-review/index.html#quick"
+        ]
+      ],
+      "workTabs": [
+        [
+          "作业列表",
+          "Assignment/index.html"
+        ],
+        [
+          "课程项目",
+          "Project/index.html"
+        ],
+        [
+          "实操与练习",
+          "Tutorials/index.html"
+        ]
+      ]
+    }
+  }
+}

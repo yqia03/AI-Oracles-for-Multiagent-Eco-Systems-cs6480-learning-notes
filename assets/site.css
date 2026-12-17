@@ -1,0 +1,18 @@
+/* Local exercise and source notes, shared by lectures and handouts. */
+.prose .overview {border-left:3px solid var(--accent);padding:1px 20px;background:var(--panel)}
+.prose .overview h2:first-child {margin-top:18px}
+.prose .knowledge {margin-block:1.4rem}
+.prose .step-label,.prose .tag {font-weight:650;color:var(--accent)}
+.prose .chapter-lead {color:var(--muted)}
+.prose .materials-link {font-size:15px}
+/* Keep lecture, topic and files together on a phone. The header stays accessible. */
+@media screen and (max-width:600px) {
+  .lecture-files :is(table,tbody) {display:block}
+  .lecture-files thead {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .lecture-files tr {display:grid;grid-template-columns:2.4rem minmax(0,1fr);gap:6px 10px;border-block-start:1px solid var(--line);padding-block:16px}
+  .lecture-files td {border:0;padding:0;line-height:1.65}
+  .lecture-files td:first-child a {display:block;background:var(--accent-soft);text-align:center;border-radius:5px;font-weight:650}
+  .lecture-files td:nth-child(2) {font-weight:650}
+  .lecture-files td:last-child {grid-column:1/-1;color:var(--muted);line-height:2.1}
+  .lecture-files td:last-child a {display:inline-block;max-width:100%}
+}
