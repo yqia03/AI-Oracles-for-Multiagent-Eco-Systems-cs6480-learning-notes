@@ -3,22 +3,22 @@
   "hub": "CityUHK-MScAI-Coursework",
   "courses": {
     "cs5486": {
-      "slug": "Intelligent_Systems-learning-notes-and-files-CityUHK-cs5486",
+      "slug": "Intelligent-Systems-CS5486-CityUHK",
       "short": "智能系统",
       "shortEn": "Systems"
     },
     "cs5489": {
-      "slug": "Machine_Learning-learning-notes-and-files-CityUHK-cs5489",
+      "slug": "Machine-Learning-CS5489-CityUHK",
       "short": "机器学习",
       "shortEn": "ML"
     },
     "cs5494": {
-      "slug": "Topics-in-Generative-AI-learning-notes-and-files-CityUHK-cs5494",
+      "slug": "Topics-in-Generative-AI-CS5494-CityUHK",
       "short": "生成式 AI",
       "shortEn": "GenAI"
     },
     "cs5495": {
-      "slug": "Explainable_AI-learning-notes-and-files-CityUHK-cs5495",
+      "slug": "Explainable-AI-CS5495-CityUHK",
       "short": "可解释 AI",
       "shortEn": "XAI"
     },
@@ -46,7 +46,7 @@
       "materials": "Lecture/index.html",
       "refs": "References/index.html",
       "unit": "讲",
-      "slug": "AI-Oracles-for-Multiagent-Eco-Systems-cs6480-learning-notes",
+      "slug": "AI-Oracles-for-Multiagent-Economic-Systems-CS6480-CityUHK",
       "zhTopics": "博弈论、资源分配、决策规则",
       "zhCaption": "用 Python 检验两种排程规则是否满足时间约束。三个模拟场景中，两种规则各胜一次，另一次打平。",
       "enTopics": "Game theory, resource allocation, decision rules",

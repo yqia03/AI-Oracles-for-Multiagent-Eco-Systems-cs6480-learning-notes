@@ -1,47 +1,55 @@
 # CS6480 · AI Oracles for Multiagent Economic Systems
 
-[课程手册](https://yqia03.github.io/AI-Oracles-for-Multiagent-Eco-Systems-cs6480-learning-notes/) · **[期末复习站](https://yqia03.github.io/AI-Oracles-for-Multiagent-Eco-Systems-cs6480-learning-notes/final-review/)** · **[下载 Cheatsheet v2（PDF，4 页）](https://raw.githubusercontent.com/yqia03/AI-Oracles-for-Multiagent-Eco-Systems-cs6480-learning-notes/refs/heads/main/final-review/CS6480_Cheatsheet_v2.pdf)** · [下载离线复习教材](https://github.com/yqia03/AI-Oracles-for-Multiagent-Eco-Systems-cs6480-learning-notes/raw/refs/heads/main/final-review/index.html)
+**多智能体经济系统中的 AI 预言机**　·　City University of Hong Kong　·　MSc Artificial Intelligence
 
-CityUHK CS6480 个人学习手册，用中文讲解课程概念，保留英文术语。期末复习站结合讲义、老师的复习课和 v3 模拟卷，覆盖第 1–9 章，英文为主，中文解析可按需展开。
+**[Read online · 在线学习](https://yqia03.github.io/AI-Oracles-for-Multiagent-Economic-Systems-CS6480-CityUHK/)**　·　[Final review · 期末复习](https://yqia03.github.io/AI-Oracles-for-Multiagent-Economic-Systems-CS6480-CityUHK/final-review/)　·　[Cheatsheet v2 · 速查表](https://yqia03.github.io/AI-Oracles-for-Multiagent-Economic-Systems-CS6480-CityUHK/final-review/CS6480_Cheatsheet_v2.pdf)
 
-## 期末复习
+Read the Chinese notes on markets, incentives and allocation. The English final review covers chapters 01–09 with expandable explanations in Chinese.
 
-| 想做什么 | 入口 |
+中文手册涵盖市场、激励与分配。英文期末复习站覆盖第 01–09 章，可按需展开中文解析。后续章节可供项目参考。
+
+[Offline review · 单文件离线复习](https://github.com/yqia03/AI-Oracles-for-Multiagent-Economic-Systems-CS6480-CityUHK/raw/refs/heads/main/final-review/index.html) · [Diagnostic · 诊断](https://yqia03.github.io/AI-Oracles-for-Multiagent-Economic-Systems-CS6480-CityUHK/final-review/#diagnostic) · [Timed exam · 计时卷](https://yqia03.github.io/AI-Oracles-for-Multiagent-Economic-Systems-CS6480-CityUHK/final-review/#mock)
+
+## Find a resource · 快速查找
+
+| Folder · 目录 | Contents · 内容 |
 | --- | --- |
-| 时间有限，先找薄弱点 | [九题诊断](https://yqia03.github.io/AI-Oracles-for-Multiagent-Eco-Systems-cs6480-learning-notes/final-review/#diagnostic) · 按错题回查对应章节 |
-| 跟着例子手算 | [九章导读](https://yqia03.github.io/AI-Oracles-for-Multiagent-Eco-Systems-cs6480-learning-notes/final-review/#chapters) · 9 个互动演示、27 道分层练习 |
-| 看英文答案怎么写 | [v3 样卷讲评](https://yqia03.github.io/AI-Oracles-for-Multiagent-Eco-Systems-cs6480-learning-notes/final-review/#v3) · 逐问解析、得分点与判断改错 |
-| 独立练一套新题 | [计时模拟卷](https://yqia03.github.io/AI-Oracles-for-Multiagent-Eco-Systems-cs6480-learning-notes/final-review/#mock) · 120 分钟，100 分，交卷后自评 |
-| 考前快速回想 | [速查页](https://yqia03.github.io/AI-Oracles-for-Multiagent-Eco-Systems-cs6480-learning-notes/final-review/#quick) · 术语、公式、记忆卡片、Cheatsheet v2 和双面 A4 速查表 |
+| [Lecture · 讲次与课件](Lecture/) | 12 chapters with handouts · 十二章与讲义 |
+| [Tutorials · 练习与实验](Tutorials/) | Six lab sheets · 六份实验题面 |
+| [Assignment · 作业与题面](Assignment/) | Problem sets by original number · 按原编号查题 |
+| [Project · 项目与案例](Project/) | D2NE, milestones and a practice lab · 项目资料与独立练习 |
+| [Review · 复习与自测](Review/) | Diagnosis, mock exam and PDFs · 诊断、模拟卷与速查 |
+| [References · 资料与出处](References/) | Canvas weeks and reading list · 周次与阅读来源 |
 
-**离线使用**　下载上方单个 HTML 文件，用浏览器打开即可。Cheatsheet v2 和双面 A4 速查表均可在速查页离线下载。进度和草稿默认保存在当前浏览器，可导出答案。计时模拟卷为自拟练习，正式考试安排以课程通知为准。
+## Lectures · 逐讲阅读
 
-## 课程笔记与资料
+| No. | Online notes · 在线笔记 | Files · 资料 |
+| --- | --- | --- |
+| 01 | [AI Oracles and Multiagent Markets · AI 预言机与多智能体市场](https://yqia03.github.io/AI-Oracles-for-Multiagent-Economic-Systems-CS6480-CityUHK/Lecture/01/index.html) | [Open · 打开](Lecture/01/) |
+| 02 | [System Modelling and Auctions · 系统建模与拍卖](https://yqia03.github.io/AI-Oracles-for-Multiagent-Economic-Systems-CS6480-CityUHK/Lecture/02/index.html) | [Open · 打开](Lecture/02/) |
+| 03 | [Best Responses and Equilibria · 最佳响应与均衡](https://yqia03.github.io/AI-Oracles-for-Multiagent-Economic-Systems-CS6480-CityUHK/Lecture/03/index.html) | [Open · 打开](Lecture/03/) |
+| 04 | [Matching and Compatibility · 匹配与兼容性](https://yqia03.github.io/AI-Oracles-for-Multiagent-Economic-Systems-CS6480-CityUHK/Lecture/04/index.html) | [Open · 打开](Lecture/04/) |
+| 05 | [Recommendation and Welfare · 推荐与福利](https://yqia03.github.io/AI-Oracles-for-Multiagent-Economic-Systems-CS6480-CityUHK/Lecture/05/index.html) | [Open · 打开](Lecture/05/) |
+| 06 | [Platform Incentives and Feedback · 平台激励与反馈](https://yqia03.github.io/AI-Oracles-for-Multiagent-Economic-Systems-CS6480-CityUHK/Lecture/06/index.html) | [Open · 打开](Lecture/06/) |
+| 07 | [AI Service Markets · AI 服务市场](https://yqia03.github.io/AI-Oracles-for-Multiagent-Economic-Systems-CS6480-CityUHK/Lecture/07/index.html) | [Open · 打开](Lecture/07/) |
+| 08 | [AI Allocation under Uncertainty · 不确定性下的 AI 服务分配](https://yqia03.github.io/AI-Oracles-for-Multiagent-Economic-Systems-CS6480-CityUHK/Lecture/08/index.html) | [Open · 打开](Lecture/08/) |
+| 09 | [Learning and Reliable AI Markets · 学习与可靠 AI 市场](https://yqia03.github.io/AI-Oracles-for-Multiagent-Economic-Systems-CS6480-CityUHK/Lecture/09/index.html) | [Open · 打开](Lecture/09/) |
+| 10 | [LLM Agents as Producers · 作为生产者的语言模型智能体](https://yqia03.github.io/AI-Oracles-for-Multiagent-Economic-Systems-CS6480-CityUHK/Lecture/10/index.html) | [Open · 打开](Lecture/10/) |
+| 11 | [Aggregation and Delegation · 汇总与授权](https://yqia03.github.io/AI-Oracles-for-Multiagent-Economic-Systems-CS6480-CityUHK/Lecture/11/index.html) | [Open · 打开](Lecture/11/) |
+| 12 | [From Walrasian CPU-Time Pricing to LLM Capacity Institutions · 从瓦尔拉斯 CPU 时间定价到 LLM 容量制度](https://yqia03.github.io/AI-Oracles-for-Multiagent-Economic-Systems-CS6480-CityUHK/Lecture/12/index.html) | [Open · 打开](Lecture/12/) |
 
-[课程目录](https://www.cityu.edu.hk/catalogue/pg/202627/course/CS6480.htm) · [Canvas（需学校登录）](https://canvas.cityu.edu.hk/courses/72512)
+## Practice · 互动与离线使用
 
-| 文件夹 | 内容 |
-| --- | --- |
-| [final-review](final-review/) | 单文件互动期末复习站与 Cheatsheet v2 PDF |
-| [Lecture](Lecture/) | 按讲次阅读、搜术语、下载讲义与课件 |
-| [Assignment](Assignment/) | 课程题面与自拟复习题，不含私人提交 |
-| [Project](Project/) | 项目说明、路线图、D2NE 讲义与课件，不含提交物 |
-| [Tutorials](Tutorials/) | Lab 题面与练习导航 |
+[Schedule jobs under a deadline · 按时间约束安排维修任务](https://yqia03.github.io/AI-Oracles-for-Multiagent-Economic-Systems-CS6480-CityUHK/visual/index.html)　·　[Download repository · 下载仓库 ZIP](https://github.com/yqia03/AI-Oracles-for-Multiagent-Economic-Systems-CS6480-CityUHK/archive/refs/heads/main.zip)
 
-第 1–5 讲复用原笔记，第 6–10 讲根据课程资料编写。第 7 讲依据正式讲义与 Beamer 课件讲解 AI 服务的选择、定价与路由。习题单用于核对主题，算例与自测均为自拟。[阅读第 7 讲](https://yqia03.github.io/AI-Oracles-for-Multiagent-Eco-Systems-cs6480-learning-notes/Lecture/07/)
+Open `index.html` in the extracted repository or download the self-contained final review. It keeps practice drafts in the current browser.
 
-2026 年 11 月 18 日的教师公告说明，考试基于第 1–9 章。后续课程与 Lab 转向项目所需的算法、协议和计算。[Canvas 教师公告（须登录）](https://canvas.cityu.edu.hk/courses/72512/discussion_topics/646858)
+解压后打开根目录 `index.html`，也可以单独下载期末复习 HTML。练习草稿保存在当前浏览器，可导出答案。
 
-第 11–12 章是课程补充参考。Canvas Week 11 列出 D2NE 双语课件、D2NE 教材与三人项目指导。Week 12 列出学生项目包与 `question-paper-and-terminology` 文件。[教材周次索引](https://yqia03.github.io/AI-Oracles-for-Multiagent-Eco-Systems-cs6480-learning-notes/Lecture/#canvas-weeks) · [Canvas Modules（须登录）](https://canvas.cityu.edu.hk/courses/72512/modules)
+## Sources · 资料说明
 
-## 来源与使用
+Unofficial study notes by a fellow student. Follow current Canvas instructions and complete your own work. Original materials retain their authors’ terms.
 
-本仓库由学生整理，供课程学习使用。复习站收录 v3 模拟题与学习讲评，未上传课堂转写原文、教师评分文件、正式考卷或个人提交件。课程材料保留原版权，详见[来源及许可](THIRD_PARTY_NOTICES.md)。
+个人学习笔记，供同学查阅。课程要求以当期 Canvas 为准，请独立完成作业。原始材料的权利归相应作者。
 
-如需离线阅读整套课程笔记，可下载仓库 ZIP，解压后打开根目录的 `index.html`。外部链接需联网。
-
-## 学习平台与维护
-
-[课程总览](https://yqia03.github.io/CityUHK-MScAI-Coursework/zh.html) · [共享模板仓库](https://github.com/yqia03/CityUHK-MScAI-Coursework)
-
-课程笔记使用公共目录。离线复习站仍把试卷、脚本、索引与两份速查表保存在单个 HTML 中。维护导航时请保留草稿、计时器和导出逻辑。公共模板与课程元数据的同步方法见总览仓库的 `platform/README.md`。
+[Code license · 代码许可](LICENSE) · [Credits · 来源与许可](THIRD_PARTY_NOTICES.md) · [Maintenance · 维护说明](References/maintenance.md) · [MScAI portfolio · 作品集](https://yqia03.github.io/CityUHK-MScAI-Coursework/)
